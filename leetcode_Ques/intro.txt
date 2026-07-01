@@ -1,0 +1,13 @@
+Introduction to Pandas (15 beginner questions) – Best if you're new to Pandas.
+
+Introduction to Pandas : https://leetcode.com/studyplan/introduction-to-pandas/
+
+30 Days of Pandas (32 questions) – Covers most Pandas concepts asked in interviews, from filtering and grouping to joins, aggregation, missing values, and statistical operations.
+
+30 Days of Pandas : https://leetcode.com/studyplan/30-days-of-pandas/
+
+Recommended order
+✅ Introduction to Pandas (15 questions)
+✅ 30 Days of Pandas (32 questions)
+
+Together, these cover 47 official LeetCode Pandas problems and are sufficient for interview preparation.
